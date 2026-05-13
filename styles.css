@@ -429,3 +429,28 @@ body {
   color: #9A8F87;
   margin-top: 4px;
 }
+
+/* 设置面板横向排列 */
+.setting-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.setting-row span:first-child {
+  width: 90px;
+  flex-shrink: 0;
+}
+
+.setting-row input {
+  width: 70px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.setting-row span:last-child {
+  flex-shrink: 0;
+}
